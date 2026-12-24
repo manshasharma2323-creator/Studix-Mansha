@@ -1,0 +1,70 @@
+
+# ========================
+# SENSITIVE / SECRET FILES
+# ========================
+# Environment variables (API keys, DB passwords, secrets)
+.env
+.env.*
+!.env.example
+*.env
+*.env.*
+!*.env.example
+
+# Firebase & Google Cloud Service Account Keys / Certificates
+serviceAccountKey.json
+*serviceAccount*.json
+*service-account*.json
+*credentials*.json
+google-services.json
+GoogleService-Info.plist
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+
+# Secret vaults & local storage
+.env.vault
+*.kdbx
+
+# ========================
+# DEPENDENCIES
+# ========================
+node_modules/
+
+# ========================
+# BUILD OUTPUT
+# ========================
+dist/
+build/
+.vite/
+
+# ========================
+# OS & EDITOR FILES
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========================
+# LOGS
+# ========================
+*.log
+npm-debug.log*
+
+# ========================
+# USER UPLOADS (if any)
+# ========================
+server/uploads/
+uploads/
+
+# ========================
+# MISC
+# ========================
+*.pid
+*.seed
+.cache/
