@@ -78,9 +78,9 @@ The platform combines the **MERN ecosystem with real-time communication technolo
 
 https://studix-web-app.onrender.com/
 
-### 💻 GitHub Repository
 
-https://github.com/Abhishek102501/Studix-Web-App
+
+
 
 ---
 
